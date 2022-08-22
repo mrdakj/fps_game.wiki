@@ -14,6 +14,7 @@ Player:
 
 Level:
 - add more rooms in the map
+- sky
 
 UI
 - add menu
@@ -22,6 +23,7 @@ UI
 General:
 - add sound and effects
 - support more materials
+- shadows
 
 Game logic:
 - add lives
