@@ -1,0 +1,3 @@
+When exporting enemy from blender to gltf gun location needs to be fixed. Blender exports a gun as it is in rest position although it is in pose position. To fix it export enemy with gun in rest position, then export in in pose position and change coordinates of gun in gltf file to be the same as in gltf file created from rest position.
+
+When exporting level, textures with UV mapping gets some offset, although it is not set in blender. Delete textures' offsets from gltf file.
