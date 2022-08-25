@@ -1,6 +1,6 @@
 AI improvements:
 - prevent collisions with other AI agents when walking
-- add shoot animation
+- improve shoot animation
 - stay idle when finish walking for couple of seconds
 - standing rotation animations when starting the path
 
