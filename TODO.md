@@ -5,17 +5,15 @@ AI improvements:
 
 Player:
 - movement speed depending on time passed
-- recharge animation
+- sound recharge animation
 - aim triangle design improvement
-- remove triangle when recharging
-- prevent shooting enemies when recharging
 
 Level:
 - add more rooms in the map
 - sky
 
 UI
-- add score in the corner
+- add bullets and lives in the corner
 
 General:
 - support more materials
