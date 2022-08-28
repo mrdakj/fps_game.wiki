@@ -4,6 +4,7 @@ AI improvements:
 - standing rotation animations when starting the path
 
 Player:
+- movement speed depending on time passed
 - recharge animation
 - aim triangle design improvement
 - remove triangle when recharging
@@ -14,7 +15,6 @@ Level:
 - sky
 
 UI
-- add menu
 - add score in the corner
 
 General:
@@ -22,4 +22,4 @@ General:
 - shadows
 
 Game logic:
-- add lives
+- add some goal
